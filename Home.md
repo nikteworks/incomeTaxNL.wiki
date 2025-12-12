@@ -22,11 +22,10 @@ Comment: These are week1 numbers for the website. App is not yet indexed on Goog
 
 ## KPI based milestones
 
-## 📈 MAU Milestones & Initiatives
 
 ## 📈 Calculator Roadmap: Milestones by Monthly Active Users (MAU)
 
-*Note: Since there is no user login, MAU is derived from unique sessions/IPs performing a core calculation within 30 days.*
+*Note: Since there is no user login/IP tracking, MAU is derived from unique sessions performing a core calculation within 30 days.*
 
 | MAU Threshold | Theme/Goal | Key Initiatives/Features | Success Metrics (KPIs) | Status | ETA |
 | :--- | :--- | :--- | :--- | :--- | :--- |
