@@ -30,3 +30,4 @@ Comment: These are week1 numbers for the website. App is not yet indexed on Goog
 | **Early Growth (500 - 5K MAU)** | **Usability & Coverage** | - **Support for Calculation Export/sharing** - Actuals vs Fictious Box 3 comparison tool - 3 smiley Feedback form - Donation banner | - $\text{Monthly Bounce Rate} < 30\%$ | **Planned** | Q1 2026 |
 | **Critical Growth (5K - 50K MAU)** | **Performance & Expansion** | - **Migrate to a paid hosting** - Prepare monetization roadmap | - $\text{Monthly Bounce Rate} < 15\%$ - $\text{Green Smiley feedback} > 70\%$ | **Planned** | Q2 2026 |
 | **Scale Up (> 50K MAU)** | **Stability & Advanced Tools** | - TBD | - TBD | **Future** | TBD |
+
